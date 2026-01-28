@@ -1,11 +1,5 @@
 import streamlit as st
 
-# Page configuration
-st.set_page_config(
-    page_title="Willie Smit - Research Profile",
-    page_icon="🔬"
-)
-
 # Profile Photo
 st.image("https://scholar.googleusercontent.com/citations?view_op=medium_photo&user=1bnsiAEAAAAJ&citpid=1", width=100)
 
